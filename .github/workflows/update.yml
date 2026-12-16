@@ -1,0 +1,61 @@
+name: Collect feeds and publish dashboard
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pai-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unpack initial dashboard package
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          root = Path.cwd().resolve()
+          if not (root / 'site/index.html').exists():
+              with ZipFile('PAI-dashboard.zip') as archive:
+                  for item in archive.infolist():
+                      target = (root / item.filename).resolve()
+                      if not target.is_relative_to(root):
+                          raise ValueError('Unsafe archive path')
+                      if '.github' in target.relative_to(root).parts:
+                          continue
+                      archive.extract(item, root)
+          PY
+      - name: Check collection, topics and editorial rules
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Collect public feeds
+        run: python scripts/collect.py
+      - name: Preserve dashboard and collected archive
+        run: |
+          git config user.name 'PAI feed collector'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site scripts '*.json' '*.md'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish dashboard and refresh public feeds'
+            git push
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
