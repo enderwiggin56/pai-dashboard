@@ -1,0 +1,422 @@
+[
+  {
+    "name": "AP News",
+    "url": "https://apnews.com/hub/world-news",
+    "type": "News",
+    "note": "Publisher link. A free direct collection feed is not configured."
+  },
+  {
+    "name": "Defense News",
+    "url": "https://www.defensenews.com/",
+    "type": "News",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Defense One",
+    "url": "https://www.defenseone.com/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "NewsNow",
+    "url": "https://www.newsnow.com/",
+    "type": "News",
+    "note": "News discovery service. Publisher link; not an automatic source."
+  },
+  {
+    "name": "The National Interest",
+    "url": "https://nationalinterest.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Foreign Policy",
+    "url": "https://foreignpolicy.com/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "C4ISRNET",
+    "url": "https://www.c4isrnet.com/",
+    "type": "News",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Breaking Defense",
+    "url": "https://breakingdefense.com/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "The Diplomat",
+    "url": "https://thediplomat.com/",
+    "type": "Research",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "The War Zone",
+    "url": "https://www.twz.com/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "The Aviationist",
+    "url": "https://theaviationist.com/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "RAND",
+    "url": "https://www.rand.org/pubs.html",
+    "type": "Research"
+  },
+  {
+    "name": "Stratfor",
+    "url": "https://worldview.stratfor.com/",
+    "type": "Research",
+    "note": "Publisher link. A usable public feed was not found; some content may require a subscription."
+  },
+  {
+    "name": "Congressional Research Service",
+    "url": "https://www.congress.gov/crs-products",
+    "type": "Research",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Institute for the Study of War",
+    "url": "https://understandingwar.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "International Institute for Strategic Studies",
+    "url": "https://www.iiss.org/",
+    "type": "Research",
+    "note": "Publisher link. Automatic collection is not configured; some content may require a subscription."
+  },
+  {
+    "name": "CSIS",
+    "label": "Center for Strategic and International Studies",
+    "url": "https://www.csis.org/analysis",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Mitchell Institute",
+    "url": "https://mitchellaerospacepower.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Modern War Institute",
+    "url": "https://mwi.westpoint.edu/",
+    "type": "Research",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Air & Space Power Journal",
+    "url": "https://www.airuniversity.af.edu/ASPJ/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Strategic Studies Quarterly",
+    "url": "https://www.airuniversity.af.edu/SSQ/Archived-Editions/",
+    "type": "Archive",
+    "note": "Archived editions; this is a reference collection, not a current news feed."
+  },
+  {
+    "name": "Journal of Indo-Pacific Affairs",
+    "url": "https://www.airuniversity.af.edu/JIPA/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Journal of European, Middle Eastern, & African Affairs",
+    "url": "https://www.airuniversity.af.edu/JEMEAA/Editions/",
+    "type": "Archive",
+    "note": "Archived journal collection; not a current news feed."
+  },
+  {
+    "name": "Naval War College Review",
+    "url": "https://digital-commons.usnwc.edu/nwc-review/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Parameters",
+    "label": "Army Parameters",
+    "url": "https://press.armywarcollege.edu/parameters/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Military Review & Army journals",
+    "url": "https://www.armyupress.army.mil/Journals/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Army branch journals",
+    "url": "https://www.lineofdeparture.army.mil/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "TRADOC",
+    "url": "https://www.tradoc.army.mil/",
+    "type": "Official",
+    "note": "Army doctrine and professional resources."
+  },
+  {
+    "name": "China Aerospace Studies Institute",
+    "url": "https://www.airuniversity.af.edu/CASI/",
+    "type": "Research",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "RUSI publications",
+    "url": "https://www.rusi.org/explore-our-research/publications",
+    "type": "Research"
+  },
+  {
+    "name": "BBC World",
+    "url": "https://www.bbc.com/news",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "BBC Africa",
+    "url": "https://www.bbc.com/news",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "BBC Middle East",
+    "url": "https://www.bbc.com/news",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "BBC Asia",
+    "url": "https://www.bbc.com/news",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "BBC Latin America",
+    "url": "https://www.bbc.com/news",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "U.S. Army",
+    "url": "https://www.army.mil/",
+    "type": "Official"
+  },
+  {
+    "name": "U.S. Air Force",
+    "url": "https://www.af.mil/",
+    "type": "Official"
+  },
+  {
+    "name": "DVIDS",
+    "url": "https://www.dvidshub.net/",
+    "type": "Official"
+  },
+  {
+    "name": "UN News",
+    "url": "https://news.un.org/en/",
+    "type": "Official",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+    "type": "Official",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Justice Department",
+    "url": "https://www.justice.gov/news",
+    "type": "Official"
+  },
+  {
+    "name": "IAEA",
+    "url": "https://www.iaea.org/newscenter",
+    "type": "Official"
+  },
+  {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/",
+    "type": "Official"
+  },
+  {
+    "name": "EIA Today in Energy",
+    "url": "https://www.eia.gov/todayinenergy/",
+    "type": "Official"
+  },
+  {
+    "name": "War on the Rocks",
+    "url": "https://warontherocks.com/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Atlantic Council",
+    "url": "https://www.atlanticcouncil.org/",
+    "type": "Research"
+  },
+  {
+    "name": "DFRLab",
+    "url": "https://dfrlab.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Jamestown Foundation",
+    "url": "https://jamestown.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "USNI News",
+    "url": "https://news.usni.org/",
+    "type": "News",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Deutsche Welle",
+    "url": "https://www.dw.com/en/",
+    "type": "News",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "Bellingcat",
+    "url": "https://www.bellingcat.com/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "InSight Crime",
+    "url": "https://insightcrime.org/",
+    "type": "Research",
+    "note": "Read reporting directly on the publisher’s website."
+  },
+  {
+    "name": "U.S. Navy",
+    "url": "https://www.navy.mil/",
+    "type": "Official"
+  },
+  {
+    "name": "UK Ministry of Defence",
+    "url": "https://www.gov.uk/government/organisations/ministry-of-defence",
+    "type": "Official",
+    "note": "Official headline links. Contains public sector information licensed under the Open Government Licence v3.0."
+  },
+  {
+    "name": "UK FCDO",
+    "url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+    "type": "Official",
+    "note": "Official headline links. Contains public sector information licensed under the Open Government Licence v3.0."
+  },
+  {
+    "name": "RealClearDefense",
+    "url": "https://www.realcleardefense.com/",
+    "type": "News",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "NPR",
+    "url": "https://www.npr.org/sections/world/",
+    "type": "News",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Atlas News",
+    "url": "https://theatlasnews.co/",
+    "type": "News"
+  },
+  {
+    "name": "Defense IQ",
+    "url": "https://www.defenceiq.com/",
+    "type": "Research"
+  },
+  {
+    "name": "OTH Journal",
+    "url": "https://othjournal.com/",
+    "type": "Journal",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Brookings",
+    "url": "https://www.brookings.edu/",
+    "type": "Research",
+    "note": "Headline and article-title links only. See collection status for availability."
+  },
+  {
+    "name": "Heritage Defense",
+    "url": "https://www.heritage.org/defense",
+    "type": "Research"
+  },
+  {
+    "name": "Dataminr",
+    "url": "https://www.dataminr.com/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "Air Force Technology",
+    "url": "https://www.airforce-technology.com/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "CIA World Factbook",
+    "url": "https://www.cia.gov/the-world-factbook/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "Liveuamap",
+    "url": "https://liveuamap.com/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "ADS-B Exchange",
+    "url": "https://www.adsbexchange.com/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "NGA Map of the World",
+    "url": "https://map.nga.mil/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "Intelligence Fusion",
+    "url": "https://www.intelligencefusion.co.uk/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  },
+  {
+    "name": "Wayback Machine",
+    "url": "https://web.archive.org/",
+    "type": "Reference",
+    "note": "Reference/tool link from the original PAI website; not an automatic news feed. Access or subscription requirements may apply."
+  }
+]

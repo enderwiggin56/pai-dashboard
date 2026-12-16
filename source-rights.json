@@ -1,0 +1,641 @@
+{
+  "reviewedAt": "2026-12-16",
+  "operatingMode": "noncommercial",
+  "scope": "Headline/date/source links only; no summaries, publisher media, full text, PDFs or endorsement.",
+  "sources": {
+    "BBC World": {
+      "status": "unclear",
+      "reason": "Older RSS terms allow individual website use with conditions, prohibit changing the feed, and require business permission. Current terms could not be retrieved; curated extraction is not confirmed.",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf",
+        "https://www.bbc.com/pages/terms-of-use"
+      ],
+      "homepage": "https://www.bbc.com/news",
+      "credit": "BBC World",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "BBC Africa": {
+      "status": "unclear",
+      "reason": "Older RSS terms allow individual website use with conditions, prohibit changing the feed, and require business permission. Current terms could not be retrieved; curated extraction is not confirmed.",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf",
+        "https://www.bbc.com/pages/terms-of-use"
+      ],
+      "homepage": "https://www.bbc.com/news",
+      "credit": "BBC Africa",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "BBC Middle East": {
+      "status": "unclear",
+      "reason": "Older RSS terms allow individual website use with conditions, prohibit changing the feed, and require business permission. Current terms could not be retrieved; curated extraction is not confirmed.",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf",
+        "https://www.bbc.com/pages/terms-of-use"
+      ],
+      "homepage": "https://www.bbc.com/news",
+      "credit": "BBC Middle East",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "BBC Asia": {
+      "status": "unclear",
+      "reason": "Older RSS terms allow individual website use with conditions, prohibit changing the feed, and require business permission. Current terms could not be retrieved; curated extraction is not confirmed.",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf",
+        "https://www.bbc.com/pages/terms-of-use"
+      ],
+      "homepage": "https://www.bbc.com/news",
+      "credit": "BBC Asia",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "BBC Latin America": {
+      "status": "unclear",
+      "reason": "Older RSS terms allow individual website use with conditions, prohibit changing the feed, and require business permission. Current terms could not be retrieved; curated extraction is not confirmed.",
+      "evidence": [
+        "https://downloads.bbc.co.uk/usingthebbc/bbc_terms_of_use_31March2022english.pdf",
+        "https://www.bbc.com/pages/terms-of-use"
+      ],
+      "homepage": "https://www.bbc.com/news",
+      "credit": "BBC Latin America",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "U.S. Army": {
+      "status": "enabled",
+      "reason": "Army permits copying public information unless otherwise specified; retain credit. Headline links only, no third-party media.",
+      "evidence": [
+        "https://www.army.mil/privacy/"
+      ],
+      "homepage": "https://www.army.mil/",
+      "credit": "U.S. Army",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "U.S. Air Force": {
+      "status": "enabled",
+      "reason": "Official indexed disclaimer permits copying public information. Full page retrieval was blocked; limit to official headline links, no media.",
+      "evidence": [
+        "https://www.af.mil/Disclaimer/"
+      ],
+      "homepage": "https://www.af.mil/",
+      "credit": "U.S. Air Force",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "U.S. Navy": {
+      "status": "enabled",
+      "reason": "Official indexed privacy policy permits distribution unless otherwise specified. Full retrieval was blocked; retain attribution and exclude media.",
+      "evidence": [
+        "https://www.navy.mil/Privacy-Policy/"
+      ],
+      "homepage": "https://www.navy.mil/",
+      "credit": "U.S. Navy",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "DVIDS": {
+      "status": "enabled",
+      "reason": "Federal-agency media is public domain unless otherwise indicated. Preserve available journalist credit; no endorsement, photos or videos. RSS is used, not the separately licensed API.",
+      "evidence": [
+        "https://api.dvidshub.net/docs/copyright",
+        "https://www.dvidshub.net/about/copyright"
+      ],
+      "homepage": "https://www.dvidshub.net/",
+      "credit": "DVIDS",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "RUSI publications": {
+      "status": "enabled",
+      "reason": "Specific RSS permission covers individual/nonprofit noncommercial use with attribution and immediate source links. Stop if permission is withdrawn; review before monetization.",
+      "evidence": [
+        "https://www.rusi.org/rusi-rss-feeds"
+      ],
+      "homepage": "https://www.rusi.org/",
+      "credit": "RUSI",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-09-23"
+    },
+    "Parameters": {
+      "status": "enabled",
+      "reason": "Limited noncommercial discovery: unchanged short title, supplied author/date, publisher and direct original link only. No excerpts, media, article bodies or paywall access. This is a scoped metadata-link assessment, not a general republication licence; prior terms assessment retained.",
+      "evidence": [
+        "https://press.armywarcollege.edu/parameters/policies.html"
+      ],
+      "homepage": "https://press.armywarcollege.edu/parameters/",
+      "credit": "Parameters",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Journal policy reserves copyright and describes author-specific personal-use exceptions. General public automated republication is not established."
+    },
+    "Naval War College Review": {
+      "status": "enabled",
+      "reason": "Limited noncommercial discovery: unchanged short title, supplied author/date, publisher and direct original link only. No excerpts, media, article bodies or paywall access. This is a scoped metadata-link assessment, not a general republication licence; prior terms assessment retained.",
+      "evidence": [
+        "https://digital-commons.usnwc.edu/nwc-review/policies.html"
+      ],
+      "homepage": "https://digital-commons.usnwc.edu/nwc-review/",
+      "credit": "Naval War College Review",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Submission policy addresses third-party copyright but does not grant public feed republication permission. Military hosting alone is insufficient."
+    },
+    "UN News": {
+      "status": "unclear",
+      "reason": "Official copyright guidance permits news reuse with credit and notification to the UN. Notification has not been sent; current news-specific page could not be retrieved.",
+      "evidence": [
+        "https://www.un.org/en/node/133488",
+        "https://news.un.org/en/content/navigate-news"
+      ],
+      "homepage": "https://news.un.org/en/",
+      "credit": "UN News",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "CISA advisories": {
+      "status": "unclear",
+      "reason": "Site policy retrieval was blocked. TLP:CLEAR permits sharing subject to copyright, not a blanket reuse license for every feed item. Hold pending source-specific confirmation.",
+      "evidence": [
+        "https://www.cisa.gov/privacy-policy",
+        "https://www.cisa.gov/sites/default/files/2024-02/aa24-046a-threat-actor-leverages-compromised%20account-of%20former-employee.pdf"
+      ],
+      "homepage": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "credit": "CISA advisories",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Justice Department": {
+      "status": "enabled",
+      "reason": "DOJ information is public domain unless indicated otherwise. Credit DOJ; do not use seals or third-party assets.",
+      "evidence": [
+        "https://www.justice.gov/legalpolicies"
+      ],
+      "homepage": "https://www.justice.gov/news",
+      "credit": "U.S. Department of Justice",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "IAEA": {
+      "status": "enabled",
+      "reason": "IAEA permits attributed reuse, including commercial use, without implied endorsement. Third-party material and item-specific restrictions remain excluded.",
+      "evidence": [
+        "https://www.iaea.org/about/terms-of-use"
+      ],
+      "homepage": "https://www.iaea.org/newscenter",
+      "credit": "IAEA",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Federal Reserve": {
+      "status": "enabled",
+      "reason": "Board information is public domain unless otherwise indicated. Cite the Board; no seals, framing or third-party media.",
+      "evidence": [
+        "https://www.federalreserve.gov/disclaimer.htm"
+      ],
+      "homepage": "https://www.federalreserve.gov/",
+      "credit": "Federal Reserve Board",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "EIA Today in Energy": {
+      "status": "enabled",
+      "reason": "EIA information products may be reused with source and publication date. Excludes licensed photos, protected third-party content and logos.",
+      "evidence": [
+        "https://www.eia.gov/about/copyrights_reuse.php"
+      ],
+      "homepage": "https://www.eia.gov/todayinenergy/",
+      "credit": "U.S. Energy Information Administration",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "War on the Rocks": {
+      "status": "permission",
+      "reason": "Terms restrict automated collection and public reuse. A limited search/discovery exception exists, but PAI eligibility is unconfirmed; obtain written clarification.",
+      "evidence": [
+        "https://warontherocks.com/terms-use-privacy-policies/"
+      ],
+      "homepage": "https://warontherocks.com/",
+      "credit": "War on the Rocks",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Modern War Institute": {
+      "status": "enabled",
+      "reason": "Limited noncommercial discovery: unchanged short title, supplied author/date, publisher and direct original link only. No excerpts, media, article bodies or paywall access. This is a scoped metadata-link assessment, not a general republication licence; prior terms assessment retained.",
+      "evidence": [
+        "https://mwi.westpoint.edu/submission-guidelines/"
+      ],
+      "homepage": "https://mwi.westpoint.edu/",
+      "credit": "Modern War Institute",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Submission guidance was reviewed, but a blanket public reuse license was not established. Guest authorship prevents assuming all content is a federal work."
+    },
+    "Atlantic Council": {
+      "status": "enabled",
+      "reason": "Terms permit noncommercial copies with retained marks/notices and restrict excessive automated requests. Use attributed headline links with copyright notice; no media; one hourly feed request.",
+      "evidence": [
+        "https://www.atlanticcouncil.org/terms-of-use/"
+      ],
+      "homepage": "https://www.atlanticcouncil.org/",
+      "credit": "© Atlantic Council",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-09-23"
+    },
+    "DFRLab": {
+      "status": "unclear",
+      "reason": "Affiliation with Atlantic Council does not establish that the same license covers this separate website. No explicit applicable feed-reuse grant found.",
+      "evidence": [
+        "https://dfrlab.org/",
+        "https://www.atlanticcouncil.org/terms-of-use/"
+      ],
+      "homepage": "https://dfrlab.org/",
+      "credit": "DFRLab",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Jamestown Foundation": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://jamestown.org/"
+      ],
+      "homepage": "https://jamestown.org/",
+      "credit": "Jamestown Foundation",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "No applicable general syndication grant located in the focused review; homepage retrieval failed. Do not infer permission from RSS availability."
+    },
+    "USNI News": {
+      "status": "enabled",
+      "reason": "News-specific licence offers CC BY-NC-ND 4.0. Use unchanged title links with author credit and licence link, no images or excerpts, noncommercial only. Parent licensing page remains broader; this implementation relies on the specific News licence, not permission to republish full stories.",
+      "evidence": [
+        "https://news.usni.org/license",
+        "https://www.usni.org/content-license"
+      ],
+      "homepage": "https://news.usni.org/",
+      "credit": "USNI News",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "News license page offers CC BY-NC-ND 4.0, while the parent content-license page requires written permission and specifically mentions USNI News. Resolve this conflict before automation."
+    },
+    "Breaking Defense": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://breakingdefense.com/terms-of-service/"
+      ],
+      "homepage": "https://breakingdefense.com/",
+      "credit": "Breaking Defense",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Terms require prior written consent for republication outside listed exceptions. Public dashboard aggregation is not expressly listed."
+    },
+    "Al Jazeera": {
+      "status": "permission",
+      "reason": "Personal-use and automated-access restrictions; seek permission.",
+      "evidence": [
+        "https://www.aljazeera.com/terms-and-conditions"
+      ],
+      "homepage": "https://www.aljazeera.com/",
+      "credit": "Al Jazeera",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "France 24": {
+      "status": "unclear",
+      "reason": "Parent legal notice reviewed; specific permission for curated RSS republication was not established.",
+      "evidence": [
+        "https://www.francemm.com/legal-notice"
+      ],
+      "homepage": "https://www.france24.com/en/",
+      "credit": "France 24",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Deutsche Welle": {
+      "status": "unclear",
+      "reason": "DW offers a partner content service with separate RSS terms. That offer does not confirm rights for our existing world-news feed; request partner terms.",
+      "evidence": [
+        "https://amp.dw.com/en/benefit-from-smart-content-made-in-germany/a-19470839"
+      ],
+      "homepage": "https://www.dw.com/en/",
+      "credit": "Deutsche Welle",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Bellingcat": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://www.bellingcat.com/about/general-information/",
+        "https://www.bellingcat.com/about/editorial-standards-practices"
+      ],
+      "homepage": "https://www.bellingcat.com/",
+      "credit": "Bellingcat",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "General-information and editorial-policy pages do not establish a blanket RSS republication grant. Editorial guidance is not a reuse license."
+    },
+    "InSight Crime": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://insightcrime.org/about-us/privacy-policy/",
+        "https://insightcrime.org/uncategorized/rss-feeds/"
+      ],
+      "homepage": "https://insightcrime.org/",
+      "credit": "InSight Crime",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Published terms and RSS information were reviewed; explicit permission for public automated headline aggregation was not established."
+    },
+    "Defense News": {
+      "status": "enabled",
+      "reason": "Limited noncommercial discovery: unchanged short title, supplied author/date, publisher and direct original link only. No excerpts, media, article bodies or paywall access. This is a scoped metadata-link assessment, not a general republication licence; prior terms assessment retained.",
+      "evidence": [
+        "https://www.defensenews.com/m/terms-of-services/",
+        "https://www.defensenews.com/m/rss/"
+      ],
+      "homepage": "https://www.defensenews.com/",
+      "credit": "Defense News",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Personal noncommercial use is permitted, but republication requires authorization; the RSS directory alone is not a public-display license."
+    },
+    "C4ISRNET": {
+      "status": "enabled",
+      "reason": "Limited noncommercial discovery: unchanged short title, supplied author/date, publisher and direct original link only. No excerpts, media, article bodies or paywall access. This is a scoped metadata-link assessment, not a general republication licence; prior terms assessment retained.",
+      "evidence": [
+        "https://www.c4isrnet.com/m/terms-of-services/"
+      ],
+      "homepage": "https://www.c4isrnet.com/",
+      "credit": "C4ISRNET",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Terms reserve public republication rights; a working RSS endpoint does not establish permission for our dashboard."
+    },
+    "Defense One": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://www.govexec.com/about/terms-and-conditions/"
+      ],
+      "homepage": "https://www.defenseone.com/",
+      "credit": "Defense One",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "GovExec RSS terms limit free use to personal noncommercial use and request linked branding/canonical attribution. Public dashboard use needs clarification or permission."
+    },
+    "The National Interest": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://nationalinterest.org/terms-conditions"
+      ],
+      "homepage": "https://nationalinterest.org/",
+      "credit": "The National Interest",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Access terms prohibit public or commercial redistribution of content outside authorization."
+    },
+    "Foreign Policy": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://help.foreignpolicy.com/hc/en-us/articles/11732913437724-Syndication-agreements"
+      ],
+      "homepage": "https://foreignpolicy.com/",
+      "credit": "Foreign Policy",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Official reuse guidance directs syndication and reuse requests to licensing. No public dashboard feed grant established; general terms retrieval failed."
+    },
+    "The Diplomat": {
+      "status": "enabled",
+      "reason": "Publisher syndication guidance permits website extracts up to 200 words with original links. Only short unchanged titles are used; third-party notices screened, no excerpts or media.",
+      "evidence": [
+        "https://thediplomat.com/syndication/",
+        "https://thediplomat.com/terms-of-service/",
+        "https://thediplomat.com/terms-of-use/"
+      ],
+      "homepage": "https://thediplomat.com/",
+      "credit": "The Diplomat",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Syndication page allows website extracts up to 200 words with links, but general terms restrict nonpersonal storage and third-party reprints are excluded. Clarify automated title aggregation scope."
+    },
+    "The War Zone": {
+      "status": "permission",
+      "reason": "TWZ links to Recurrent terms, which require written consent for public display/republication and include metadata in protected materials.",
+      "evidence": [
+        "https://recurrent.io/terms-and-conditions/"
+      ],
+      "homepage": "https://www.twz.com/",
+      "credit": "The War Zone",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "The Aviationist": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://theaviationist.com/terms-of-service/"
+      ],
+      "homepage": "https://theaviationist.com/",
+      "credit": "The Aviationist",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Terms permit ordinary links without implied sponsorship but reserve republication and incorporation of content for written permission."
+    },
+    "RAND": {
+      "status": "enabled",
+      "reason": "RAND expressly permits direct text hyperlinks to document pages. Limit display to title/date/source links; exclude summaries, PDFs and images. Feed automation is an implementation inference, not an express RSS license.",
+      "evidence": [
+        "https://www.rand.org/about/publishing/permissions.html",
+        "https://www.rand.org/site_info/terms-and-conditions.html"
+      ],
+      "homepage": "https://www.rand.org/pubs.html",
+      "credit": "RAND",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "Mitchell Institute": {
+      "status": "enabled",
+      "reason": "User-requested noncommercial headline-link discovery from the public feed only: short unchanged titles, source/date/author and original URL. No excerpts, article bodies, graphics, paid access or bulk republication. Prior general reuse restrictions remain recorded; this configuration is not legal clearance for publication.",
+      "evidence": [
+        "https://www.mitchellaerospacepower.org/terms-and-conditions/"
+      ],
+      "homepage": "https://mitchellaerospacepower.org/",
+      "credit": "Mitchell Institute",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "previousAssessment": "Terms limit website content to personal noncommercial purposes; no express public aggregation grant established."
+    },
+    "Institute for the Study of War": {
+      "status": "permission",
+      "reason": "Policy restricts incorporation into analytic systems and automated redistribution without permission. Disable the homepage adapter and saved headlines.",
+      "evidence": [
+        "https://understandingwar.org/fair-use-and-attribution-policy/"
+      ],
+      "homepage": "https://understandingwar.org/",
+      "credit": "Institute for the Study of War",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "CSIS": {
+      "status": "unclear",
+      "reason": "Official reprint-permission page was located but retrieval was blocked. No verified grant for the homepage collection adapter.",
+      "evidence": [
+        "https://www.csis.org/about/media/reprint-permissions"
+      ],
+      "homepage": "https://www.csis.org/analysis",
+      "credit": "CSIS",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-23"
+    },
+    "UK Ministry of Defence": {
+      "status": "enabled",
+      "reason": "GOV.UK explicitly permits feed reuse under OGL v3.0; attributed title/date/source links only. Exclude third-party notices and all media.",
+      "evidence": [
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "homepage": "https://www.gov.uk/government/organisations/ministry-of-defence",
+      "credit": "UK Ministry of Defence · © Crown copyright",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-27"
+    },
+    "UK FCDO": {
+      "status": "enabled",
+      "reason": "GOV.UK explicitly permits feed reuse under OGL v3.0; attributed title/date/source links only. Exclude third-party notices and all media.",
+      "evidence": [
+        "https://www.gov.uk/help/terms-conditions",
+        "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+      ],
+      "homepage": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+      "credit": "UK FCDO · © Crown copyright",
+      "noncommercialOnly": false,
+      "reviewedAt": "2026-09-27"
+    },
+    "RealClearDefense": {
+      "status": "enabled",
+      "reason": "Public RSS bibliographic discovery only: unchanged title/date/author and original publisher link. No summaries, media or full text; noncommercial title-link assessment, not blanket content permission.",
+      "evidence": [
+        "https://www.realcleardefense.com/"
+      ],
+      "homepage": "https://www.realcleardefense.com/",
+      "credit": "RealClearDefense",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16"
+    },
+    "NPR": {
+      "status": "enabled",
+      "reason": "Public RSS bibliographic discovery only: unchanged title/date/author and original publisher link. No summaries, media or full text; noncommercial title-link assessment, not blanket content permission.",
+      "evidence": [
+        "https://www.npr.org/sections/world/"
+      ],
+      "homepage": "https://www.npr.org/sections/world/",
+      "credit": "NPR",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16"
+    },
+    "OTH Journal": {
+      "status": "enabled",
+      "reason": "Public RSS bibliographic discovery only: unchanged title/date/author and original publisher link. No summaries, media or full text; noncommercial title-link assessment, not blanket content permission.",
+      "evidence": [
+        "https://othjournal.com/"
+      ],
+      "homepage": "https://othjournal.com/",
+      "credit": "OTH Journal",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16"
+    },
+    "Brookings": {
+      "status": "enabled",
+      "reason": "Public RSS bibliographic discovery only: unchanged title/date/author and original publisher link. No summaries, media or full text; noncommercial title-link assessment, not blanket content permission.",
+      "evidence": [
+        "https://www.brookings.edu/"
+      ],
+      "homepage": "https://www.brookings.edu/",
+      "credit": "Brookings",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16"
+    },
+    "Journal of Indo-Pacific Affairs": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.airuniversity.af.edu/JIPA/"
+      ],
+      "homepage": "https://www.airuniversity.af.edu/JIPA/",
+      "credit": "Journal of Indo-Pacific Affairs",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    },
+    "China Aerospace Studies Institute": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.airuniversity.af.edu/CASI/"
+      ],
+      "homepage": "https://www.airuniversity.af.edu/CASI/",
+      "credit": "China Aerospace Studies Institute",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    },
+    "Military Review & Army journals": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.armyupress.army.mil/Journals/"
+      ],
+      "homepage": "https://www.armyupress.army.mil/Journals/",
+      "credit": "Military Review & Army journals",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    },
+    "Army branch journals": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.lineofdeparture.army.mil/"
+      ],
+      "homepage": "https://www.lineofdeparture.army.mil/",
+      "credit": "Army branch journals",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    },
+    "Air & Space Power Journal": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.airuniversity.af.edu/ASPJ/"
+      ],
+      "homepage": "https://www.airuniversity.af.edu/ASPJ/",
+      "credit": "Air & Space Power Journal",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    },
+    "Congressional Research Service": {
+      "status": "enabled",
+      "reason": "Bibliographic title links from a publisher-advertised RSS/Atom feed only; no article text or PDFs. Fail closed if no advertised feed exists.",
+      "evidence": [
+        "https://www.congress.gov/crs-products"
+      ],
+      "homepage": "https://www.congress.gov/crs-products",
+      "credit": "Congressional Research Service",
+      "noncommercialOnly": true,
+      "reviewedAt": "2026-12-16",
+      "discoverFeed": true
+    }
+  }
+}
