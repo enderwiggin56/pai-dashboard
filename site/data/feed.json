@@ -1,7 +1,148 @@
 {
   "schemaVersion": 8,
-  "collectedAt": "2026-12-17T11:54:27.695963+00:00",
+  "collectedAt": "2026-12-17T13:17:46.703907+00:00",
   "articles": [
+    {
+      "id": "f39d9bfecf73106d",
+      "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+      "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+      "source": "Defense News",
+      "author": "Linus Höller",
+      "kind": "News",
+      "subtype": "News reporting",
+      "published": "2026-12-17T13:00:30+00:00",
+      "countries": [
+        "Germany"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [
+        "Modernization",
+        "Politics & security"
+      ],
+      "defenseTopics": [
+        "Land Posture & Armor"
+      ],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "6d3bcb5668d2cd87",
+      "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+      "source": "Defense News",
+      "author": "Daniel Terrill",
+      "kind": "News",
+      "subtype": "News reporting",
+      "published": "2026-12-17T13:00:00+00:00",
+      "countries": [
+        "United States"
+      ],
+      "aors": [
+        "NORTHCOM"
+      ],
+      "topics": [
+        "Modernization"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [
+        "NORTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": true
+    },
+    {
+      "id": "5410fdd892ee3bda",
+      "title": "Russia: list of designations and sanctions notices",
+      "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
+      "source": "UK FCDO",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T12:03:56+00:00",
+      "countries": [
+        "Russia"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "0adf1b6c2ab98276",
+      "title": "Guidance: The UK Sanctions List",
+      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+      "source": "UK FCDO",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T12:03:42+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "965708bf8d19607d",
+      "title": "Corporate report: UK women, peace and security national action plan 2026 to 2030",
+      "url": "https://www.gov.uk/government/publications/uk-women-peace-and-security-national-action-plan-2026-to-2030",
+      "source": "UK FCDO",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T12:00:02+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
     {
       "id": "f3f30ef79f8e6890",
       "title": "Former U.S. Navy Sailor Convicted for Failure to Register as Sex Offender",
@@ -24,6 +165,76 @@
       "event": "",
       "newsScore": 55,
       "newsLabel": "Defense developments",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "d03e929426c801d9",
+      "title": "Armed Forces Compensation Scheme (AFCS)",
+      "url": "https://www.gov.uk/guidance/armed-forces-compensation-scheme-afcs",
+      "source": "UK Ministry of Defence",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T11:55:22+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "1183355ecf6ff948",
+      "title": "War Pension Scheme (WPS)",
+      "url": "https://www.gov.uk/guidance/war-pension-scheme-wps",
+      "source": "UK Ministry of Defence",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T11:55:08+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "f3041eb59fa841d7",
+      "title": "Apply for Armed Forces Compensation or a War Pension",
+      "url": "https://www.gov.uk/guidance/apply-for-armed-forces-compensation-or-a-war-pension",
+      "source": "UK Ministry of Defence",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-17T11:54:54+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
       "briefRegions": [],
       "readingOrder": 0,
       "initiative": false
@@ -404,6 +615,28 @@
         "CENTCOM",
         "INDOPACOM"
       ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "8fa2d0497ef143ec",
+      "title": "Unchartered Waters: The Regulatory Gap in Nuclear-Powered Commercial Shipping",
+      "url": "https://www.rusi.org/networks/uk-poni/nuclear-reactions/unchartered-waters-regulatory-gap-nuclear-powered-commercial-shipping",
+      "source": "RUSI publications",
+      "author": "Sadie Stewart and Danielle Trembath, Sadie Stewart, Danielle Trembath",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-17T00:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 45,
+      "newsLabel": "Analysis & research",
+      "briefRegions": [],
       "readingOrder": 0,
       "initiative": false
     },
@@ -1018,60 +1251,6 @@
       "newsScore": 55,
       "newsLabel": "Defense developments",
       "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "0adf1b6c2ab98276",
-      "title": "Guidance: The UK Sanctions List",
-      "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-      "source": "UK FCDO",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": "2026-12-16T15:14:20+00:00",
-      "countries": [],
-      "aors": [],
-      "topics": [
-        "Politics & security"
-      ],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 40,
-      "newsLabel": "Security & policy",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "5410fdd892ee3bda",
-      "title": "Russia: list of designations and sanctions notices",
-      "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
-      "source": "UK FCDO",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": "2026-12-16T15:14:09+00:00",
-      "countries": [
-        "Russia"
-      ],
-      "aors": [
-        "EUCOM"
-      ],
-      "topics": [
-        "Politics & security"
-      ],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 40,
-      "newsLabel": "Security & policy",
-      "briefRegions": [
-        "EUCOM"
-      ],
       "readingOrder": 0,
       "initiative": false
     },
@@ -9243,7 +9422,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9252,7 +9431,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9262,8 +9441,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 46,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Bellingcat",
@@ -9272,8 +9451,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Breaking Defense",
@@ -9282,8 +9461,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Brookings",
@@ -9291,7 +9470,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9301,8 +9480,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "China Aerospace Studies Institute",
@@ -9310,7 +9489,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9319,7 +9498,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9329,8 +9508,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Defense News",
@@ -9338,9 +9517,9 @@
       "kind": "News",
       "method": "RSS feed",
       "ok": true,
-      "count": 6,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "count": 7,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Defense One",
@@ -9349,8 +9528,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 11,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "EIA Today in Energy",
@@ -9359,8 +9538,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Federal Reserve",
@@ -9369,8 +9548,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Foreign Policy",
@@ -9379,8 +9558,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "IAEA",
@@ -9389,8 +9568,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 11,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "InSight Crime",
@@ -9399,8 +9578,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 4,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Jamestown Foundation",
@@ -9408,7 +9587,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9417,17 +9596,16 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
       "name": "Justice Department",
       "url": "https://www.justice.gov/news/rss?type=press_release",
       "kind": "Official",
-      "method": "RSS feed",
-      "ok": true,
-      "count": 5,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "ok": false,
+      "count": 0,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
     },
     {
@@ -9436,17 +9614,16 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
       "name": "Mitchell Institute",
       "url": "https://mitchellaerospacepower.org/feed/",
       "kind": "Research",
-      "method": "RSS feed",
-      "ok": true,
-      "count": 8,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "ok": false,
+      "count": 0,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
     },
     {
@@ -9456,8 +9633,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 2,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "NPR",
@@ -9466,8 +9643,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 2,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Naval War College Review",
@@ -9476,17 +9653,18 @@
       "method": "RSS feed",
       "ok": true,
       "count": 11,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "OTH Journal",
       "url": "https://othjournal.com/feed/",
       "kind": "Journal",
-      "ok": false,
-      "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T10:56:59.360448+00:00"
+      "method": "RSS feed",
+      "ok": true,
+      "count": 6,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "Parameters",
@@ -9495,8 +9673,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "RAND",
@@ -9505,8 +9683,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 2,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "RUSI publications",
@@ -9514,9 +9692,9 @@
       "kind": "Research",
       "method": "RSS feed",
       "ok": true,
-      "count": 9,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "count": 10,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "RealClearDefense",
@@ -9525,8 +9703,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 16,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "The Aviationist",
@@ -9535,8 +9713,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 4,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "The Diplomat",
@@ -9545,8 +9723,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 30,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "The National Interest",
@@ -9554,9 +9732,9 @@
       "kind": "Research",
       "method": "RSS feed",
       "ok": true,
-      "count": 7,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "count": 6,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "U.S. Air Force",
@@ -9565,8 +9743,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 10,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "U.S. Army",
@@ -9574,7 +9752,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
+      "checked": "2026-12-17T13:17:46.703907+00:00",
       "lastSuccess": null
     },
     {
@@ -9584,8 +9762,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 23,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "UK FCDO",
@@ -9593,9 +9771,9 @@
       "kind": "Official",
       "method": "RSS feed",
       "ok": true,
-      "count": 6,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "count": 7,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "UK Ministry of Defence",
@@ -9603,9 +9781,9 @@
       "kind": "Official",
       "method": "RSS feed",
       "ok": true,
-      "count": 9,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "count": 12,
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     },
     {
       "name": "USNI News",
@@ -9614,8 +9792,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 13,
-      "checked": "2026-12-17T11:54:27.695963+00:00",
-      "lastSuccess": "2026-12-17T11:54:27.695963+00:00"
+      "checked": "2026-12-17T13:17:46.703907+00:00",
+      "lastSuccess": "2026-12-17T13:17:46.703907+00:00"
     }
   ],
   "countries": {
