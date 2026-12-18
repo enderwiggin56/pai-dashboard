@@ -1,7 +1,37 @@
 {
   "schemaVersion": 8,
-  "collectedAt": "2026-12-18T16:52:44.104631+00:00",
+  "collectedAt": "2026-12-18T17:48:02.692008+00:00",
   "articles": [
+    {
+      "id": "ade5ade2e3b93a6e",
+      "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+      "url": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+      "source": "Defense News",
+      "author": "Ben Murray",
+      "kind": "News",
+      "subtype": "News reporting",
+      "published": "2026-12-18T17:36:40+00:00",
+      "countries": [
+        "Ukraine"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
     {
       "id": "b2563edb82d42f3e",
       "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
@@ -1059,6 +1089,102 @@
       "event": "",
       "newsScore": 0,
       "newsLabel": "",
+      "briefRegions": [
+        "NORTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "d0cd395a6e6e64a1",
+      "title": "Federal Jury Found Man Guilty on All Counts in Drug Trafficking Case Involving Over 500 Grams of Methamphetamine and 400 Grams of Fentanyl",
+      "url": "https://www.justice.gov/usao-mn/pr/federal-jury-found-man-guilty-all-counts-drug-trafficking-case-involving-over-500-grams",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-18T12:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "ccfd24d594ec6697",
+      "title": "Maryland Man Indicted on Child Exploitation Charges",
+      "url": "https://www.justice.gov/usao-md/pr/maryland-man-indicted-child-exploitation-charges-0",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-18T12:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "f3cb8ba80d93fd6c",
+      "title": "Carmel Man Indicted in Alleged $1 Million Ponzi Scheme",
+      "url": "https://www.justice.gov/usao-sdin/pr/carmel-man-indicted-alleged-1-million-ponzi-scheme",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-18T12:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "24609c67a2429027",
+      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
+      "url": "https://www.justice.gov/usao-mn/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-18T12:00:00+00:00",
+      "countries": [
+        "Mexico"
+      ],
+      "aors": [
+        "NORTHCOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
       "briefRegions": [
         "NORTHCOM"
       ],
@@ -2721,36 +2847,6 @@
       "newsScore": 55,
       "newsLabel": "Defense developments",
       "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "2b736971a2b0d73e",
-      "title": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
-      "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
-      "source": "Justice Department",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": "2026-12-17T12:00:00+00:00",
-      "countries": [
-        "Mexico"
-      ],
-      "aors": [
-        "NORTHCOM"
-      ],
-      "topics": [
-        "Politics & security"
-      ],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 40,
-      "newsLabel": "Security & policy",
-      "briefRegions": [
-        "NORTHCOM"
-      ],
       "readingOrder": 0,
       "initiative": false
     },
@@ -4569,7 +4665,7 @@
       "title": "Braw in The Diplomat on undersea war in the Indo-Pacific",
       "url": "https://www.atlanticcouncil.org/commentary/braw-in-the-diplomat-on-undersea-war-in-the-indo-pacific/",
       "source": "Atlantic Council",
-      "author": "mtrunkey",
+      "author": "Elisabeth Braw",
       "kind": "Research",
       "subtype": "Research / commentary",
       "published": "2026-12-16T16:44:38+00:00",
@@ -13045,7 +13141,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13054,7 +13150,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13063,9 +13159,9 @@
       "kind": "Research",
       "method": "RSS feed",
       "ok": true,
-      "count": 48,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "count": 47,
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Bellingcat",
@@ -13074,8 +13170,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Breaking Defense",
@@ -13084,8 +13180,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Brookings",
@@ -13093,7 +13189,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13103,8 +13199,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "China Aerospace Studies Institute",
@@ -13112,7 +13208,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13121,7 +13217,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13131,8 +13227,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Defense News",
@@ -13141,8 +13237,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 5,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Defense One",
@@ -13151,8 +13247,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 11,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "EIA Today in Energy",
@@ -13161,8 +13257,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Federal Reserve",
@@ -13171,8 +13267,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Foreign Policy",
@@ -13181,8 +13277,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "IAEA",
@@ -13191,8 +13287,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 10,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "InSight Crime",
@@ -13201,8 +13297,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Jamestown Foundation",
@@ -13210,7 +13306,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13219,7 +13315,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13229,8 +13325,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Military Review & Army journals",
@@ -13238,7 +13334,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13248,8 +13344,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Modern War Institute",
@@ -13258,8 +13354,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "NPR",
@@ -13268,8 +13364,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "Naval War College Review",
@@ -13278,17 +13374,16 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "OTH Journal",
       "url": "https://othjournal.com/feed/",
       "kind": "Journal",
-      "method": "RSS feed",
-      "ok": true,
-      "count": 6,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "ok": false,
+      "count": 0,
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
     },
     {
@@ -13298,8 +13393,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "RAND",
@@ -13308,8 +13403,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 2,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "RUSI publications",
@@ -13318,8 +13413,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "RealClearDefense",
@@ -13328,8 +13423,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 16,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "The Aviationist",
@@ -13338,8 +13433,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 4,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "The Diplomat",
@@ -13348,8 +13443,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 27,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "The National Interest",
@@ -13358,8 +13453,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "U.S. Air Force",
@@ -13368,8 +13463,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "U.S. Army",
@@ -13377,7 +13472,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
+      "checked": "2026-12-18T17:48:02.692008+00:00",
       "lastSuccess": null
     },
     {
@@ -13387,8 +13482,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 24,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "UK FCDO",
@@ -13397,8 +13492,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 0,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "UK Ministry of Defence",
@@ -13407,8 +13502,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     },
     {
       "name": "USNI News",
@@ -13416,9 +13511,9 @@
       "kind": "News",
       "method": "RSS feed",
       "ok": true,
-      "count": 13,
-      "checked": "2026-12-18T16:52:44.104631+00:00",
-      "lastSuccess": "2026-12-18T16:52:44.104631+00:00"
+      "count": 12,
+      "checked": "2026-12-18T17:48:02.692008+00:00",
+      "lastSuccess": "2026-12-18T17:48:02.692008+00:00"
     }
   ],
   "countries": {
