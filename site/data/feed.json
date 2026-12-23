@@ -1,7 +1,51 @@
 {
   "schemaVersion": 8,
-  "collectedAt": "2026-12-23T11:56:16.017976+00:00",
+  "collectedAt": "2026-12-23T13:19:11.016476+00:00",
   "articles": [
+    {
+      "id": "8e2fd979370e4d5b",
+      "title": "America Must Compete to Export Nuclear Reactors",
+      "url": "https://nationalinterest.org/blog/energy-world/america-must-compete-to-export-nuclear-reactors",
+      "source": "The National Interest",
+      "author": "Rashmi Singh",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-23T12:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 45,
+      "newsLabel": "Analysis & research",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "fd1d1e5953ed3621",
+      "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-23T10:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
     {
       "id": "196f7bdd57e003a8",
       "title": "Statutory guidance: Global human rights and IHL sanctions: guidance",
@@ -5949,6 +5993,34 @@
       "initiative": true
     },
     {
+      "id": "639e4e426ae32041",
+      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-18T09:57:15+00:00",
+      "countries": [
+        "Ukraine"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
       "id": "5809dee812d03059",
       "title": "The Mindat Frontline: Where the Myanmar Military Struggles to Breach Defenses of the Chin Resistance",
       "url": "https://thediplomat.com/2026/12/the-mindat-frontline-where-the-myanmar-military-struggles-to-breach-defenses-of-the-chin-resistance/",
@@ -11873,6 +11945,28 @@
       "initiative": false
     },
     {
+      "id": "2fa30d8059246e4f",
+      "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-14T17:00:51+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
       "id": "5efa1a1d49594329",
       "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
       "url": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
@@ -11947,6 +12041,28 @@
       "briefRegions": [
         "INDOPACOM"
       ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "c7c371ba9520ccbd",
+      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-14T14:46:29+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
       "readingOrder": 0,
       "initiative": false
     },
@@ -12090,6 +12206,28 @@
       "topics": [
         "Politics & security"
       ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "a4f162de8ae8933e",
+      "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
+      "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-14T09:04:14+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
       "defenseTopics": [],
       "services": [],
       "militaryScore": 0,
@@ -12449,6 +12587,34 @@
       "initiative": false
     },
     {
+      "id": "770271169c8c9225",
+      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-11T15:30:00+00:00",
+      "countries": [
+        "Russia"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
       "id": "fc7aec3222886c23",
       "title": "Northrop Grumman and the U.S. Air Force Complete SiAW Developmental Flight Test",
       "url": "https://theaviationist.com/2026/12/11/siaw-developmental-flight-test/",
@@ -12525,6 +12691,30 @@
       "briefRegions": [
         "INDOPACOM"
       ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "3523c98a794dc43c",
+      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
+      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-11T12:19:43+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
       "readingOrder": 0,
       "initiative": false
     },
@@ -13013,6 +13203,34 @@
       "initiative": false
     },
     {
+      "id": "25e590b4483f010b",
+      "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
+      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-10T16:59:10+00:00",
+      "countries": [
+        "Ukraine"
+      ],
+      "aors": [
+        "EUCOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "EUCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
       "id": "d78e284282b2bba3",
       "title": "Air Force pushes Megatron RFP to ‘early 2027’",
       "url": "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027/",
@@ -13182,6 +13400,28 @@
       "briefRegions": [],
       "readingOrder": 2,
       "initiative": true
+    },
+    {
+      "id": "447498635ca59e55",
+      "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
+      "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
+      "source": "IAEA",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-10T13:59:53+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
     },
     {
       "id": "2a7fb0fed9d17cff",
@@ -17378,174 +17618,6 @@
       "initiative": false
     },
     {
-      "id": "2fa30d8059246e4f",
-      "title": "IAEA Partnership with First Lady Melania Trump Initiative to Advance Nuclear Technology Education for Peaceful Purposes",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-partnership-with-first-lady-melania-trump-initiative-to-advance-nuclear-technology-education-for-peaceful-purposes",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "c7c371ba9520ccbd",
-      "title": "IAEA Safety Mission Sees Progress at Hungary’s Paks Nuclear Power Plant, Encourages Continued Improvement",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-safety-mission-sees-progress-at-hungarys-paks-nuclear-power-plant-encourages-continued-improvement",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "a4f162de8ae8933e",
-      "title": "Can Nuclear Science Help Flood-hit Nepal Find Clean Water?",
-      "url": "http://www.iaea.org/newscenter/multimedia/videos/can-nuclear-science-help-flood-hit-nepal-find-clean-water",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "770271169c8c9225",
-      "title": "IAEA Sees Commitment to Operational Safety at Russian Federation's Novovoronezh Nuclear Power Plant",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-sees-commitment-to-operational-safety-at-russian-federations-novovoronezh-nuclear-power-plant",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [
-        "Russia"
-      ],
-      "aors": [
-        "EUCOM"
-      ],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [
-        "EUCOM"
-      ],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "3523c98a794dc43c",
-      "title": "IAEA Mission to Indonesia Finds Sustained Commitment to Strengthening Nuclear Security",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-to-indonesia-finds-sustained-commitment-to-strengthening-nuclear-security",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [
-        "Politics & security"
-      ],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "25e590b4483f010b",
-      "title": "Update 379 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-379-iaea-director-general-statement-on-situation-in-ukraine",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [
-        "Ukraine"
-      ],
-      "aors": [
-        "EUCOM"
-      ],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 40,
-      "newsLabel": "Security & policy",
-      "briefRegions": [
-        "EUCOM"
-      ],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "447498635ca59e55",
-      "title": "Young People Talk Nuclear Careers with the IAEA at UN Youth Townhall",
-      "url": "http://www.iaea.org/newscenter/news/young-people-talk-nuclear-careers-with-the-iaea-at-un-youth-townhall",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
       "id": "931bb7f46ef080ec",
       "title": "IAEA Concludes Operational Safety Review at France’s Saint-Laurent Nuclear Power Plant",
       "url": "http://www.iaea.org/newscenter/pressreleases/iaea-concludes-operational-safety-review-at-frances-saint-laurent-nuclear-power-plant",
@@ -17650,56 +17722,6 @@
       ],
       "readingOrder": 0,
       "initiative": false
-    },
-    {
-      "id": "639e4e426ae32041",
-      "title": "Update 380 – IAEA Director General Statement on Situation in Ukraine",
-      "url": "http://www.iaea.org/newscenter/pressreleases/update-380-iaea-director-general-statement-on-situation-in-ukraine",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [
-        "Ukraine"
-      ],
-      "aors": [
-        "EUCOM"
-      ],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 40,
-      "newsLabel": "Security & policy",
-      "briefRegions": [
-        "EUCOM"
-      ],
-      "readingOrder": 0,
-      "initiative": false
-    },
-    {
-      "id": "fd1d1e5953ed3621",
-      "title": "IAEA Mission Reviews Bangladesh's Nuclear Infrastructure Ahead of First Nuclear Power Plant Operation",
-      "url": "http://www.iaea.org/newscenter/pressreleases/iaea-mission-reviews-bangladeshs-nuclear-infrastructure-ahead-of-first-nuclear-power-plant-operation",
-      "source": "IAEA",
-      "author": "",
-      "kind": "Official",
-      "subtype": "Official statement",
-      "published": null,
-      "countries": [],
-      "aors": [],
-      "topics": [],
-      "defenseTopics": [],
-      "services": [],
-      "militaryScore": 0,
-      "event": "",
-      "newsScore": 55,
-      "newsLabel": "Defense developments",
-      "briefRegions": [],
-      "readingOrder": 0,
-      "initiative": false
     }
   ],
   "sources": [
@@ -17709,7 +17731,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17718,7 +17740,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17728,8 +17750,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 46,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Bellingcat",
@@ -17738,8 +17760,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Breaking Defense",
@@ -17748,17 +17770,18 @@
       "method": "RSS feed",
       "ok": true,
       "count": 12,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Brookings",
       "url": "https://www.brookings.edu/feed/",
       "kind": "Research",
-      "ok": false,
+      "method": "RSS feed",
+      "ok": true,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-21T01:45:49.060696+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "C4ISRNET",
@@ -17767,8 +17790,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "China Aerospace Studies Institute",
@@ -17776,7 +17799,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17785,7 +17808,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17795,8 +17818,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Defense News",
@@ -17805,8 +17828,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Defense One",
@@ -17815,8 +17838,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 10,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "EIA Today in Energy",
@@ -17824,7 +17847,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": "2026-12-18T20:52:37.390023+00:00"
     },
     {
@@ -17834,8 +17857,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Foreign Policy",
@@ -17844,8 +17867,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "IAEA",
@@ -17854,8 +17877,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "InSight Crime",
@@ -17864,8 +17887,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Jamestown Foundation",
@@ -17873,7 +17896,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17882,7 +17905,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17892,8 +17915,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Military Review & Army journals",
@@ -17901,7 +17924,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -17911,8 +17934,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Modern War Institute",
@@ -17921,8 +17944,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 4,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "NPR",
@@ -17930,9 +17953,9 @@
       "kind": "News",
       "method": "RSS feed",
       "ok": true,
-      "count": 4,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "count": 3,
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "Naval War College Review",
@@ -17941,8 +17964,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "OTH Journal",
@@ -17950,7 +17973,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": "2026-12-23T10:03:43.495039+00:00"
     },
     {
@@ -17960,8 +17983,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "RAND",
@@ -17970,8 +17993,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "RUSI publications",
@@ -17980,8 +18003,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "RealClearDefense",
@@ -17990,8 +18013,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 17,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "The Aviationist",
@@ -18000,8 +18023,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 5,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "The Diplomat",
@@ -18010,8 +18033,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 31,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "The National Interest",
@@ -18020,8 +18043,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "U.S. Air Force",
@@ -18030,8 +18053,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "U.S. Army",
@@ -18039,7 +18062,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
+      "checked": "2026-12-23T13:19:11.016476+00:00",
       "lastSuccess": null
     },
     {
@@ -18049,8 +18072,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 17,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "UK FCDO",
@@ -18059,8 +18082,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "UK Ministry of Defence",
@@ -18069,8 +18092,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 10,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     },
     {
       "name": "USNI News",
@@ -18079,8 +18102,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-23T11:56:16.017976+00:00",
-      "lastSuccess": "2026-12-23T11:56:16.017976+00:00"
+      "checked": "2026-12-23T13:19:11.016476+00:00",
+      "lastSuccess": "2026-12-23T13:19:11.016476+00:00"
     }
   ],
   "countries": {
