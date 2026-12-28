@@ -1,7 +1,159 @@
 {
   "schemaVersion": 8,
-  "collectedAt": "2026-12-28T17:57:26.152368+00:00",
+  "collectedAt": "2026-12-28T19:09:47.957140+00:00",
   "articles": [
+    {
+      "id": "81f08407ffb1e14f",
+      "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+      "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
+      "source": "Defense News",
+      "author": "Cristina Stassis",
+      "kind": "News",
+      "subtype": "News reporting",
+      "published": "2026-12-28T19:08:23+00:00",
+      "countries": [
+        "Cuba"
+      ],
+      "aors": [
+        "SOUTHCOM"
+      ],
+      "topics": [
+        "Modernization"
+      ],
+      "defenseTopics": [
+        "Airpower & Strike"
+      ],
+      "services": [],
+      "militaryScore": 110,
+      "event": "Combat & operations",
+      "newsScore": 110,
+      "newsLabel": "Combat & operations",
+      "briefRegions": [
+        "SOUTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": true
+    },
+    {
+      "id": "baeb07d023cbcd82",
+      "title": "NATO Is on the Cusp of a New Arms Agreement with Japan",
+      "url": "https://nationalinterest.org/blog/buzz/nato-on-cusp-of-new-arms-agreement-japan-ps-122826",
+      "source": "The National Interest",
+      "author": "Peter Suciu",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T19:00:00+00:00",
+      "countries": [
+        "Japan"
+      ],
+      "aors": [
+        "EUCOM",
+        "INDOPACOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 45,
+      "newsLabel": "Analysis & research",
+      "briefRegions": [
+        "EUCOM",
+        "INDOPACOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "4faeea7741a1b99c",
+      "title": "What’s next after US airstrikes on Cuba?",
+      "url": "https://www.atlanticcouncil.org/content-series/fastthinking/whats-next-after-us-airstrikes-on-cuba/",
+      "source": "Atlantic Council",
+      "author": "Atlantic Council experts",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T18:31:55+00:00",
+      "countries": [
+        "Cuba"
+      ],
+      "aors": [
+        "SOUTHCOM"
+      ],
+      "topics": [],
+      "defenseTopics": [
+        "Airpower & Strike"
+      ],
+      "services": [],
+      "militaryScore": 0,
+      "event": "Combat & operations",
+      "newsScore": 110,
+      "newsLabel": "Combat & operations",
+      "briefRegions": [
+        "SOUTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "0aafd2f7618976d7",
+      "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
+      "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
+      "source": "Breaking Defense",
+      "author": "Ashley Roque",
+      "kind": "News",
+      "subtype": "News reporting",
+      "published": "2026-12-28T18:01:18+00:00",
+      "countries": [
+        "Cuba"
+      ],
+      "aors": [
+        "SOUTHCOM"
+      ],
+      "topics": [
+        "Modernization"
+      ],
+      "defenseTopics": [
+        "Airpower & Strike"
+      ],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 55,
+      "newsLabel": "Defense developments",
+      "briefRegions": [
+        "SOUTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": true
+    },
+    {
+      "id": "df389f9a01430445",
+      "title": "Army Reserve Officer Scouts Disaster Response Technology at Amazon-Led Field Exercise",
+      "url": "https://www.dvidshub.net/news/582180/army-reserve-officer-scouts-disaster-response-technology-amazon-led-field-exercise",
+      "source": "DVIDS",
+      "author": "Master Sgt. Deidra Knight",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-28T17:59:08+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [
+        "Doctrine & training"
+      ],
+      "defenseTopics": [
+        "Land Posture & Armor"
+      ],
+      "services": [
+        "Army"
+      ],
+      "militaryScore": 60,
+      "event": "Exercises & readiness",
+      "newsScore": 60,
+      "newsLabel": "Exercises & readiness",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": true
+    },
     {
       "id": "676905bff44f5989",
       "title": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview",
@@ -63,6 +215,62 @@
       ],
       "readingOrder": 0,
       "initiative": true
+    },
+    {
+      "id": "98524bed97e66ae0",
+      "title": "Australia to Settle Free Trade Deal With EU in 2027",
+      "url": "https://thediplomat.com/2026/12/australia-to-settle-free-trade-deal-with-eu-in-2027/",
+      "source": "The Diplomat",
+      "author": "Grant Wyeth",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T15:31:00+00:00",
+      "countries": [
+        "Australia"
+      ],
+      "aors": [
+        "INDOPACOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [
+        "INDOPACOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "8f6a57b748c40133",
+      "title": "China Mobilizes National Data Infrastructure to Power Its AI Economy",
+      "url": "https://thediplomat.com/2026/12/china-mobilizes-national-data-infrastructure-to-power-its-ai-economy/",
+      "source": "The Diplomat",
+      "author": "Charles Mok",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T14:35:00+00:00",
+      "countries": [
+        "China"
+      ],
+      "aors": [
+        "INDOPACOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [
+        "INDOPACOM"
+      ],
+      "readingOrder": 3,
+      "initiative": false
     },
     {
       "id": "3e7cd2a46bacf036",
@@ -151,6 +359,64 @@
       "newsScore": 55,
       "newsLabel": "Defense developments",
       "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "ef9e95aa94fc1b16",
+      "title": "Kim Says North Korea Has Strengthened Its Nuclear Posture",
+      "url": "https://thediplomat.com/2026/12/kim-says-north-korea-has-strengthened-its-nuclear-posture/",
+      "source": "The Diplomat",
+      "author": "Mitch Shin",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T14:00:00+00:00",
+      "countries": [
+        "North Korea"
+      ],
+      "aors": [
+        "INDOPACOM"
+      ],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 45,
+      "newsLabel": "Analysis & research",
+      "briefRegions": [
+        "INDOPACOM"
+      ],
+      "readingOrder": 2,
+      "initiative": false
+    },
+    {
+      "id": "c1ef0b35dd1d324b",
+      "title": "Japan’s Record FY2027 Defense Budget Prioritizes ‘New Ways of Warfare’",
+      "url": "https://thediplomat.com/2026/12/japans-record-fy2027-defense-budget-prioritizes-new-ways-of-warfare/",
+      "source": "The Diplomat",
+      "author": "Takahashi Kosuke",
+      "kind": "Research",
+      "subtype": "Research / commentary",
+      "published": "2026-12-28T13:34:00+00:00",
+      "countries": [
+        "Japan"
+      ],
+      "aors": [
+        "INDOPACOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 45,
+      "newsLabel": "Analysis & research",
+      "briefRegions": [
+        "INDOPACOM"
+      ],
       "readingOrder": 0,
       "initiative": false
     },
@@ -415,6 +681,84 @@
       "newsScore": 55,
       "newsLabel": "Defense developments",
       "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "0bb1cd0e0a9bd387",
+      "title": "Three Individuals Charged with Importation of Cocaine as Part of the Homeland Security Task Force (HSTF)",
+      "url": "https://www.justice.gov/usao-pr/pr/three-individuals-charged-importation-cocaine-part-homeland-security-task-force-hstf",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-28T12:00:00+00:00",
+      "countries": [],
+      "aors": [
+        "NORTHCOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "NORTHCOM"
+      ],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "df8b87d7360f0e56",
+      "title": "Alexandria Man Sentenced to Eight Years in Federal Prison for Cocaine Trafficking Conspiracy",
+      "url": "https://www.justice.gov/usao-wdla/pr/alexandria-man-sentenced-eight-years-federal-prison-cocaine-trafficking-conspiracy",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-28T12:00:00+00:00",
+      "countries": [],
+      "aors": [],
+      "topics": [],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 0,
+      "newsLabel": "",
+      "briefRegions": [],
+      "readingOrder": 0,
+      "initiative": false
+    },
+    {
+      "id": "e2e116391fede431",
+      "title": "Pensacola Man Pleads Guilty to Fentanyl and Methamphetamine Charges in Homeland Security Task Force Investigation",
+      "url": "https://www.justice.gov/usao-ndfl/pr/pensacola-man-pleads-guilty-fentanyl-and-methamphetamine-charges-homeland-security",
+      "source": "Justice Department",
+      "author": "",
+      "kind": "Official",
+      "subtype": "Official statement",
+      "published": "2026-12-28T12:00:00+00:00",
+      "countries": [],
+      "aors": [
+        "NORTHCOM"
+      ],
+      "topics": [
+        "Politics & security"
+      ],
+      "defenseTopics": [],
+      "services": [],
+      "militaryScore": 0,
+      "event": "",
+      "newsScore": 40,
+      "newsLabel": "Security & policy",
+      "briefRegions": [
+        "NORTHCOM"
+      ],
       "readingOrder": 0,
       "initiative": false
     },
@@ -21288,7 +21632,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21297,7 +21641,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21307,8 +21651,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 49,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Bellingcat",
@@ -21317,8 +21661,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 3,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Breaking Defense",
@@ -21327,8 +21671,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 12,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Brookings",
@@ -21336,7 +21680,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": "2026-12-28T10:20:55.343404+00:00"
     },
     {
@@ -21346,8 +21690,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "China Aerospace Studies Institute",
@@ -21355,7 +21699,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21364,7 +21708,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21373,9 +21717,9 @@
       "kind": "Official",
       "method": "RSS feed",
       "ok": true,
-      "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "count": 1,
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Defense News",
@@ -21383,9 +21727,9 @@
       "kind": "News",
       "method": "RSS feed",
       "ok": true,
-      "count": 7,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "count": 6,
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Defense One",
@@ -21394,8 +21738,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 13,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "EIA Today in Energy",
@@ -21403,7 +21747,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": "2026-12-18T20:52:37.390023+00:00"
     },
     {
@@ -21413,8 +21757,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Foreign Policy",
@@ -21423,8 +21767,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "IAEA",
@@ -21433,8 +21777,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "InSight Crime",
@@ -21443,8 +21787,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 2,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Jamestown Foundation",
@@ -21452,7 +21796,7 @@
       "kind": "Research",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21461,7 +21805,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21470,9 +21814,9 @@
       "kind": "Official",
       "method": "RSS feed",
       "ok": true,
-      "count": 13,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "count": 10,
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Military Review & Army journals",
@@ -21480,7 +21824,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21490,8 +21834,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Modern War Institute",
@@ -21500,8 +21844,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 4,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "NPR",
@@ -21510,8 +21854,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "Naval War College Review",
@@ -21520,8 +21864,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "OTH Journal",
@@ -21529,7 +21873,7 @@
       "kind": "Journal",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": "2026-12-28T09:21:08.138766+00:00"
     },
     {
@@ -21539,8 +21883,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 9,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "RAND",
@@ -21549,8 +21893,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 1,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "RUSI publications",
@@ -21559,8 +21903,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "RealClearDefense",
@@ -21569,8 +21913,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 18,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "The Aviationist",
@@ -21579,8 +21923,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 10,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "The Diplomat",
@@ -21589,8 +21933,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 33,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "The National Interest",
@@ -21598,9 +21942,9 @@
       "kind": "Research",
       "method": "RSS feed",
       "ok": true,
-      "count": 7,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "count": 8,
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "U.S. Air Force",
@@ -21609,8 +21953,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 8,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "U.S. Army",
@@ -21618,7 +21962,7 @@
       "kind": "Official",
       "ok": false,
       "count": 0,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
+      "checked": "2026-12-28T19:09:47.957140+00:00",
       "lastSuccess": null
     },
     {
@@ -21628,8 +21972,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 16,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "UK FCDO",
@@ -21638,8 +21982,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 6,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "UK Ministry of Defence",
@@ -21648,8 +21992,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 11,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     },
     {
       "name": "USNI News",
@@ -21658,8 +22002,8 @@
       "method": "RSS feed",
       "ok": true,
       "count": 7,
-      "checked": "2026-12-28T17:57:26.152368+00:00",
-      "lastSuccess": "2026-12-28T17:57:26.152368+00:00"
+      "checked": "2026-12-28T19:09:47.957140+00:00",
+      "lastSuccess": "2026-12-28T19:09:47.957140+00:00"
     }
   ],
   "countries": {
